@@ -1,0 +1,833 @@
+PROJECT: Build a Next-Generation Indian Freelancing Marketplace
+1. Your Role
+
+Act as a world-class product designer, SaaS architect, senior full-stack developer, fintech integration specialist, and growth strategist.
+
+Design and build a complete, production-oriented freelancing marketplace for India, inspired by the core functionality of Upwork and Freelancer.com, but with a distinctive product identity, smarter project bidding, transparent freelancer rankings, secure milestone-based payments, and a frictionless experience for Indian users.
+
+The website must be a functional application, not merely a landing page or static UI prototype.
+
+Use a scalable architecture that supports freelancers, clients, administrators, payments, project discovery, bidding, messaging, reviews, and dispute resolution.
+
+Working product name: KaamSetu
+Tagline: “Your Skills. Your Market. Your Growth.”
+
+Treat this name as provisional and make branding configurable.
+
+2. Product Vision and Unique Selling Proposition
+
+Create an Indian-first platform that connects businesses, startups, agencies, and individuals with skilled Indian freelancers across multiple domains.
+
+The platform must solve these problems:
+
+Clients struggle to find reliable freelancers within their budget.
+Freelancers struggle to discover genuine projects and win clients.
+New freelancers struggle to compete against established profiles.
+Clients receive too many irrelevant proposals.
+Both sides need transparent pricing, dependable communication, and payment protection.
+Indian users need convenient INR payments and compliant withdrawal options.
+Signature concept: KaamScore + SmartBid + Project Vault
+
+Build three signature product features.
+
+A. KaamScore — Trust and performance profile
+
+Create a transparent freelancer reputation system based on:
+
+Verified identity and relevant credentials.
+Completed projects and client reviews.
+On-time delivery.
+Communication and responsiveness.
+Client satisfaction.
+Verified portfolio and demonstrated skills.
+
+Show the individual components behind the score rather than using an unexplained black-box rating. Do not let paid subscriptions buy higher trust rankings. Give new freelancers opportunities to demonstrate their skills without falsely presenting them as experienced.
+
+B. SmartBid — Intelligent project bidding
+
+When clients post projects, freelancers submit proposals with:
+
+Their proposed price.
+Delivery timeline.
+Cover letter and relevant experience.
+Portfolio samples.
+Milestone suggestions.
+Optional introductory offer or alternative project approach.
+
+Allow clients to compare proposals side by side, shortlist candidates, ask questions, negotiate, and select a freelancer.
+
+When multiple suitable bids exist, enable an optional structured competitive bidding mode. The client can choose normal proposal comparison, confidential quote collection, or a transparent reverse auction with clear rules, a fixed closing time, and visible price changes only when participants have consented to that format.
+
+Do not automatically award projects to the lowest bidder. Consider skills, reputation, delivery plan, communication, and budget fit.
+
+C. Project Vault — Milestone-based payment protection
+
+Support a project workflow in which clients fund agreed milestones through an authorized payment provider or regulated payment arrangement. Display the funding status, work status, approval status, and release status clearly.
+
+Implement milestone proposals, funding confirmation, deliverable submission, client approval, revision requests, refunds, and dispute escalation.
+
+Never represent a payment as escrow-protected unless the actual provider and legal arrangement support that functionality.
+
+3. Target Audience
+
+Support the following users:
+
+Indian freelancers, including beginners and experienced professionals.
+Small and medium-sized businesses.
+Indian startups and founders.
+Digital marketing agencies.
+Ecommerce businesses.
+Enterprise clients.
+Students and early-career professionals seeking eligible paid work.
+International clients hiring Indian talent, subject to applicable regulations.
+
+Make the experience mobile-first, accessible, fast, and suitable for users with different levels of technical experience.
+
+4. Freelancing Categories
+
+Create a searchable multi-domain marketplace.
+
+Include:
+
+Web Development
+Mobile App Development
+AI, Machine Learning and Automation
+Data Analytics and Data Science
+UI/UX Design
+Graphic Design and Branding
+Video Editing and Animation
+Content Writing and Copywriting
+Translation and Regional Languages
+Digital Marketing and SEO
+Social Media Management
+Sales and Lead Generation
+Virtual Assistance
+Accounting and Bookkeeping
+Finance and Business Consulting
+Legal and Compliance Services
+Architecture and Interior Design
+CAD and 3D Modeling
+Photography
+Music and Audio Production
+Tutoring and Online Education
+Customer Support
+HR and Recruitment
+Cybersecurity
+Cloud and DevOps
+No-Code Development
+Research and Data Entry
+Other Professional Services
+
+Each category must have its own landing page, filters, featured freelancers, popular skills, relevant projects, and SEO-friendly URLs.
+
+Allow administrators to create additional categories and subcategories.
+
+5. Public Website Structure
+
+Build the following pages.
+
+A. Home Page
+
+Create a premium, modern landing page with:
+
+Sticky responsive navigation.
+Logo and category navigation.
+Search bar for skills, freelancers, and projects.
+“Find Work” and “Hire Talent” primary actions.
+Hero heading: “India's Talent. Unlimited Possibilities.”
+Supporting text emphasizing trusted talent, transparent bidding, and secure project payments.
+Animated search and category elements.
+Popular category cards.
+Featured freelancers with real rating data when available.
+Trending projects.
+How it works for clients and freelancers.
+A preview of the SmartBid process.
+Trust and safety section.
+Freelancer success stories and verified testimonials only.
+Pricing and fee transparency.
+FAQ section.
+Footer with company, legal, support, and social links.
+
+Include a visually appealing interactive project discovery preview and a live-looking interface only when the underlying data is real or explicitly labeled as demo data.
+
+B. Browse Projects
+
+Route: /projects
+
+Features:
+
+Search by title, skills, and description.
+Filter by category and subcategory.
+Budget range in INR.
+Fixed-price and hourly projects.
+Experience level.
+Project duration.
+Remote or location-specific requirements.
+Number of proposals, when available.
+Posted date.
+Verified client status.
+Sort by relevance, newest, budget, and deadline.
+
+Project cards should show title, description preview, required skills, budget, delivery deadline, client verification status, and proposal count.
+
+C. Find Freelancers
+
+Route: /talent
+
+Features:
+
+Search by name, skill, and service.
+Filter by category, experience, rate, availability, rating, and language.
+Portfolio previews.
+Verified skills and credentials.
+KaamScore breakdown.
+Completed projects.
+Hourly or project-based rates.
+Availability indicator based on actual profile settings.
+Save freelancer, invite to project, and send message actions.
+D. Freelancer Profile
+
+Route: /freelancer/[username]
+
+Include:
+
+Profile photo and professional headline.
+Bio and skill tags.
+Portfolio and case studies.
+Verified qualifications.
+Work history.
+Completed projects.
+Public reviews.
+Rating breakdown.
+KaamScore explanation.
+Hourly rate or service packages.
+Languages and location.
+Availability.
+Response metrics, calculated from actual data.
+Invite to project and contact actions.
+
+Do not expose private contact information before permitted by the platform's privacy rules.
+
+E. Project Details
+
+Route: /projects/[projectId]
+
+Include:
+
+Full project brief.
+Client profile and verification status.
+Budget and project type.
+Required skills.
+Deliverables and timeline.
+Milestone requirements.
+Proposal deadline.
+Number of bids.
+Client activity where privacy permits.
+Submit Proposal.
+Ask a Question.
+Save Project.
+Report Project.
+F. Authentication and Onboarding
+
+Create dedicated flows for:
+
+Email and password registration.
+Email verification.
+Login and logout.
+Password recovery.
+Google OAuth, when configured.
+Role selection: Freelancer, Client, or Both.
+Freelancer profile setup.
+Client organization setup.
+Required consent and terms acceptance.
+Identity verification status.
+
+Support users who work as both freelancers and clients, with an easy role switcher.
+
+Never store raw passwords. Use a secure authentication provider and appropriate session handling.
+
+6. Freelancer Dashboard
+
+Route: /dashboard/freelancer
+
+Create a clean, responsive workspace with a collapsible sidebar.
+
+Dashboard modules:
+
+Overview.
+Recommended projects.
+My proposals.
+Active contracts.
+Messages.
+Milestones and deliverables.
+Earnings.
+Withdrawals.
+Reviews and reputation.
+Portfolio.
+Saved projects.
+Notifications.
+Account and security settings.
+
+Overview cards:
+
+Active projects.
+Pending proposals.
+Profile views, if tracked.
+Completed projects.
+Available balance.
+Pending payments.
+Total earnings.
+Client feedback.
+
+Show an earnings chart, recent activity, project deadlines, proposal status, and a personalized project recommendation feed.
+
+Provide actionable empty states that explain how a new freelancer can get started.
+
+7. Client Dashboard
+
+Route: /dashboard/client
+
+Include:
+
+Post a Project.
+My Projects.
+Incoming Proposals.
+Shortlisted Freelancers.
+Active Contracts.
+Milestones.
+Messages.
+Payments and Invoices.
+Disputes.
+Reviews.
+Organization Profile.
+Team Members.
+Settings.
+
+Clients should be able to:
+
+Create, edit, pause, and close projects.
+Review proposals side by side.
+Compare prices, timelines, experience, and reputation.
+Message shortlisted freelancers.
+Negotiate scope and milestones.
+Make an offer.
+Accept a proposal.
+Fund authorized payment arrangements.
+Approve deliverables.
+Request revisions.
+Release eligible milestone payments.
+Raise a dispute.
+Leave a review after an eligible completed engagement.
+
+Require clear confirmation before financially consequential actions.
+
+8. Advanced Bidding Engine
+
+Build a real proposal management and bidding system.
+
+Standard bidding mode
+Client publishes a project.
+Eligible freelancers discover the project.
+Freelancers submit proposals.
+The system validates proposal requirements and deadlines.
+The client reviews and compares bids.
+The client shortlists and communicates with candidates.
+The client accepts an offer.
+Both parties confirm the scope, price, and milestones.
+The contract becomes active after the required acceptance and funding conditions are met.
+Competitive auction mode
+
+Allow clients to explicitly enable a reverse auction before bids begin.
+
+Rules:
+
+Clearly state whether bids are confidential or visible.
+Set a closing time and show the countdown.
+Define minimum and maximum bid amounts where appropriate.
+Enforce currency, revision, and timeline constraints.
+Prevent users from editing or withdrawing bids in prohibited states.
+Log bid changes for auditability.
+Prevent the same user from manipulating their own auction.
+Provide rate limits and server-side validation.
+Show a clear warning that the lowest bid does not guarantee selection.
+Allow the client to select the best qualifying proposal, subject to the published auction rules.
+Notify participants when the auction closes.
+
+Include anti-collusion controls, spam detection, suspicious activity flags, and fair treatment of new freelancers.
+
+Do not implement fake live bids or fabricate competing bidders.
+
+9. Messaging and Collaboration
+
+Route: /messages
+
+Build a real-time messaging interface with:
+
+Conversation list.
+Searchable conversations.
+Message timestamps.
+Read receipts where supported.
+Typing indicators where supported.
+File attachments with size and type restrictions.
+Project-linked conversations.
+Proposal references.
+Milestone and contract summaries.
+Notifications for new messages.
+Block and report functionality.
+
+Use a real-time backend service or WebSocket-compatible infrastructure. Enforce authorization on every conversation and attachment.
+
+Provide a secure way to share deliverables and project files. Do not expose private files through guessable public URLs.
+
+10. Indian Payment Infrastructure
+
+Build a provider-abstracted payment system designed for Indian customers and freelancers.
+
+Client payment methods
+
+Plan for integration with a suitable authorized provider such as:
+
+Razorpay.
+Cashfree Payments.
+Another eligible provider that supports the required marketplace business model.
+
+Evaluate the provider's current support for INR payments, UPI, cards, net banking, refunds, webhooks, payouts, and any marketplace or split-settlement requirements before selecting an integration.
+
+Freelancer withdrawals
+
+Design the payout workflow for eligible Indian bank accounts and supported payout methods. UPI payouts may be offered where the selected provider and use case support them.
+
+Required features:
+
+Bank account management.
+Account ownership verification where supported.
+Withdrawal eligibility checks.
+Available, pending, and paid balances.
+Withdrawal request history.
+Payout status tracking.
+Failed payout handling.
+Refund and chargeback adjustments.
+Provider reference IDs.
+Downloadable statements.
+Admin reconciliation tools.
+
+Never store complete bank credentials unnecessarily. Encrypt sensitive information and use provider tokens or verified payment methods where available.
+
+Payment ledger
+
+Implement an immutable, auditable transaction ledger with entries for:
+
+Client deposits and charges.
+Project funding.
+Milestone allocations.
+Platform fees.
+Applicable taxes.
+Refunds.
+Disputes.
+Freelancer earnings.
+Payout requests.
+Payout completions and failures.
+Adjustments.
+
+Use integer minor currency units for monetary calculations, such as paise for INR. Avoid floating-point arithmetic for financial amounts.
+
+All financial state transitions must be validated server-side. Use idempotency keys and signed webhook verification to prevent duplicate charges, duplicate payouts, and forged payment updates.
+
+Critical financial compliance
+
+Do not assume that receiving client money, holding balances, operating escrow, splitting settlements, or paying freelancers is automatically permitted by a standard payment gateway.
+
+Choose a business and settlement model approved by the relevant payment provider and appropriate for applicable Indian law. Confirm applicable RBI requirements, KYC, AML obligations, tax treatment, invoicing, GST, TDS, data protection, and cross-border payment rules with qualified professionals.
+
+Until the necessary integrations and approvals are configured, provide a clearly labeled sandbox payment experience. Never simulate a successful real-world payout.
+
+11. Platform Revenue Model
+
+Build configurable revenue settings with:
+
+A transparent freelancer service fee.
+A client-side fee where commercially appropriate.
+Optional freelancer subscriptions.
+Optional promoted profiles.
+Optional featured project listings.
+Enterprise hiring plans.
+Optional service packages.
+
+Administrators must be able to configure fees, taxes, plan limits, and promotional settings.
+
+Do not allow paid placement to override safety checks or misrepresent trust scores. Display all applicable fees before a user confirms a transaction.
+
+12. Reviews, Reputation, and Trust
+
+Implement:
+
+Reviews available only after eligible completed contracts.
+Separate client and freelancer feedback.
+Overall ratings and category-level ratings.
+Review submission deadlines.
+Moderation and reporting.
+Anti-review-manipulation checks.
+A dispute and appeal process.
+Verified project completion labels.
+Transparent profile score calculations.
+
+Prevent duplicate reviews for the same contract. Do not permit users to buy reviews, fabricate testimonials, or remove legitimate negative feedback simply because it is unfavorable.
+
+Show insufficient review history clearly for new users.
+
+13. Admin Panel
+
+Route: /admin
+
+Use role-based access control and separate administrator permissions.
+
+Include:
+
+User and organization management.
+Freelancer verification review.
+Project moderation.
+Proposal and auction monitoring.
+Payment transaction monitoring.
+Payout and reconciliation management.
+Refund and dispute management.
+Reviews and abuse reports.
+Category and skill management.
+Platform fee configuration.
+Subscription management.
+CMS and SEO management.
+Notification templates.
+Analytics and conversion metrics.
+Audit logs.
+Security alerts.
+Feature flags and integration status.
+
+Sensitive administrative actions must require appropriate permissions, confirmation, and an audit record. Never allow administrators to silently rewrite ledger history.
+
+14. Visual Design System
+
+Create a premium, original SaaS aesthetic rather than copying Upwork or Freelancer.com.
+
+Visual direction
+Background: warm off-white or very light neutral.
+Primary color: deep indigo or midnight navy.
+Accent: electric violet or teal.
+Success: accessible green.
+Warning: amber.
+Text: high-contrast charcoal.
+Cards: clean surfaces with subtle borders.
+Typography: Inter, Manrope, or another readable modern sans-serif.
+Icons: consistent Lucide-style icon system.
+Rounded corners: moderate, consistent radii.
+Spacing: generous and systematic.
+Shadows: subtle and purposeful.
+
+Create both light and dark themes if feasible.
+
+Animations
+
+Use restrained, performance-friendly animations:
+
+Hero text reveal.
+Soft gradient movement.
+Scroll-triggered section entrances.
+Card hover elevation.
+Animated project status indicators.
+Dashboard chart transitions.
+Sidebar transitions.
+Smooth tab switching.
+Subtle page transitions.
+Skeleton loading states.
+Toast notifications.
+
+Animations must never obstruct forms, financial actions, accessibility, or mobile performance. Respect reduced-motion preferences.
+
+Avoid excessive glowing effects, distracting parallax, oversized gradients, and unnecessary animation on every element.
+
+Responsive layouts
+
+Support:
+
+Desktop dashboards.
+Tablet navigation.
+Mobile project cards.
+Mobile proposal submission.
+Mobile messaging.
+Mobile-friendly payment and withdrawal flows.
+
+Use accessible color contrast, keyboard navigation, visible focus states, descriptive form labels, and helpful error messages.
+
+15. Suggested Technology Stack
+
+Use the following stack unless the development environment requires a compatible alternative.
+
+Frontend:
+
+Next.js with App Router.
+React and TypeScript.
+Tailwind CSS.
+A consistent accessible component library.
+Framer Motion or an equivalent animation library.
+A charting library for dashboard analytics.
+
+Backend:
+
+Next.js server-side routes or a dedicated API service.
+PostgreSQL.
+Prisma or an equivalent database ORM.
+Supabase Auth or another established authentication provider.
+Supabase Realtime or a suitable messaging infrastructure.
+Object storage for portfolio assets and project files.
+Server-side validation with Zod or an equivalent schema library.
+
+Integrations:
+
+Razorpay or Cashfree, subject to provider approval and feature availability.
+Email provider for verification and transactional notifications.
+SMS or WhatsApp provider only where authorized and appropriate.
+Error monitoring and application analytics.
+Search infrastructure that can scale from PostgreSQL search to a dedicated search service.
+
+Use environment variables for all secrets. Provide a documented .env.example file with placeholder names, never real secrets.
+
+16. Database Architecture
+
+Create relational database models for:
+
+users
+user_roles
+freelancer_profiles
+client_organizations
+organization_members
+skills
+categories
+freelancer_skills
+portfolios
+portfolio_assets
+projects
+project_skills
+project_milestones
+proposals
+proposal_revisions
+auction_sessions
+auction_bids
+contracts
+contract_milestones
+conversations
+conversation_members
+messages
+message_attachments
+payment_customers
+payment_transactions
+ledger_accounts
+ledger_entries
+payout_requests
+payout_events
+refunds
+disputes
+reviews
+notifications
+saved_projects
+saved_freelancers
+subscriptions
+verification_records
+reports
+audit_logs
+platform_settings
+
+Define foreign keys, appropriate unique constraints, indexes, timestamps, soft-delete rules where appropriate, and explicit status transitions.
+
+Store monetary amounts as integer minor units with an associated currency code. Store timestamps consistently in UTC and display them in the user's local timezone.
+
+Use database transactions for financial operations and contract state changes.
+
+17. Security and Reliability
+
+Implement:
+
+Server-side authorization.
+Role-based and resource-level access controls.
+Secure session management.
+Email verification.
+Rate limiting.
+Input validation.
+Protection against common web vulnerabilities.
+Secure file upload validation.
+Private storage access policies.
+CSRF protection where applicable.
+Content security policies.
+Secrets management.
+Payment webhook signature verification.
+Idempotent payment operations.
+Audit logging.
+Backups and recovery planning.
+Abuse detection and reporting.
+Privacy-conscious analytics.
+Account deletion and data export workflows where applicable.
+
+Never trust client-side role flags, payment status, bid prices, or user-submitted reputation values. Verify all sensitive actions on the server.
+
+18. AI-Powered Features
+
+Create an AI integration layer with the following optional features:
+
+Project description assistant.
+Freelancer-to-project matching.
+Proposal writing assistance.
+Skill and category suggestions.
+Duplicate or suspicious project detection.
+Project scope clarification.
+Summarization of long proposals.
+Budget and timeline guidance based on available marketplace data.
+
+AI suggestions must be clearly identified. Do not fabricate market statistics or guarantee a project's budget or success.
+
+Never let AI autonomously execute a payout, accept a contract, alter a review, or make an irreversible financial decision.
+
+Allow users to opt out of optional AI processing where appropriate and protect private messages and project data.
+
+19. Notifications and Email
+
+Implement notifications for:
+
+New relevant projects.
+Proposal submission.
+Proposal viewed or shortlisted, where supported.
+New messages.
+Offer received.
+Offer accepted or rejected.
+Contract started.
+Milestone funded.
+Deliverable submitted.
+Revision requested.
+Milestone approved.
+Payment status changed.
+Payout status changed.
+Dispute updates.
+Review reminders.
+Security alerts.
+
+Include in-app notifications, notification preferences, and transactional email templates. Send payment and security emails only in response to verified events.
+
+20. Search Engine Optimization
+
+Implement:
+
+Unique page titles and descriptions.
+Canonical URLs.
+Structured data where valid.
+Sitemap generation.
+Robots directives.
+Fast-loading pages.
+Semantic headings.
+Indexable category and service pages.
+Public freelancer profile pages subject to user privacy settings.
+Project pages with sensible indexing and expiry policies.
+
+Use descriptive URLs such as:
+
+/categories/web-development
+/projects/build-a-business-website
+/talent/ui-ux-designer
+/freelancer/username
+/how-it-works
+/pricing
+/trust-and-safety
+
+Avoid indexing private dashboards, private messages, personal financial information, and confidential projects.
+
+21. Development Phases
+
+Build in the following order.
+
+Phase 1 — Functional MVP
+Branding and responsive public pages.
+Authentication and onboarding.
+Freelancer and client profiles.
+Project posting and discovery.
+Proposal submission and comparison.
+Basic contract workflow.
+Project-linked messaging.
+Reviews.
+Admin moderation.
+Database and authorization.
+Phase 2 — Payments and Trust
+Provider sandbox integration.
+Payment ledger.
+Milestone workflow.
+Payment reconciliation.
+Payout request workflow.
+Verification.
+Refunds and disputes.
+Security hardening.
+Phase 3 — Differentiation
+SmartBid auctions.
+KaamScore.
+AI-assisted matching.
+Personalized recommendations.
+Subscriptions.
+Advanced analytics.
+Enterprise hiring tools.
+Phase 4 — Launch Readiness
+Production payment-provider approval.
+Legal and compliance review.
+Load testing.
+Accessibility audit.
+Security testing.
+Backup and recovery validation.
+SEO and analytics.
+Monitoring and operational documentation.
+22. Required Deliverables
+
+Deliver a working application with:
+
+Complete public website.
+Functional authentication.
+Freelancer and client dashboards.
+Project creation and discovery.
+Proposal and bidding workflow.
+Project-linked messaging.
+Contract and milestone workflow.
+Payment integration abstraction.
+Admin panel.
+Database schema and migrations.
+Secure API endpoints.
+Form validation and useful error states.
+Responsive layouts.
+Reusable design system.
+Seed data clearly marked as demo data.
+Automated tests for important workflows.
+Environment configuration template.
+Setup and deployment documentation.
+Payment integration and compliance checklist.
+Production readiness checklist.
+23. Acceptance Criteria
+
+The project is not complete merely because the landing page looks attractive.
+
+Verify that:
+
+Users can register and authenticate.
+Freelancers can complete their profiles.
+Clients can post projects.
+Freelancers can discover projects and submit proposals.
+Clients can compare, shortlist, and accept proposals.
+Auction rules are enforced on the server.
+Unauthorized users cannot access private projects or conversations.
+Contracts and milestones follow valid state transitions.
+Payment webhooks are authenticated and idempotent.
+Demo payment events cannot be mistaken for real transactions.
+Reviews require eligible completed engagements.
+Administrators have appropriately scoped permissions.
+The interface works on mobile and desktop.
+Empty, loading, success, and failure states are implemented.
+Important user journeys have automated tests.
+No secrets, private keys, or production credentials are committed to the repository.
+Final Instruction
+
+First establish the architecture, data model, user journeys, and visual design system. Then implement the application incrementally, prioritizing a fully functional MVP over an impressive but nonfunctional mockup.
+
+Create a distinctive Indian freelancing brand that users can trust, with transparent bidding, fair opportunities for beginners, verifiable reputation, strong communication tools, and a compliant path to INR payments.
+
+Use realistic demo data only where necessary. Clearly distinguish mocked functionality from live integrations. Do not invent payment success, freelancer reviews, live bidders, verification results, or real marketplace statistics.
+
+At the end, provide the application structure, database schema, setup instructions, required environment variables, implemented features, remaining integration work, and deployment instructions.

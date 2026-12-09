@@ -1,0 +1,8 @@
+{
+  "name": "Remix KaamSetu",
+  "description": "Next-generation Indian freelancing marketplace connecting businesses with verified Indian talent featuring KaamScore reputation, SmartBid transparent auctions, and Project Vault milestone payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
